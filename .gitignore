@@ -1,4 +1,13 @@
 .DS_Store
 *.tar.gz
 
-hw2/data
+# local-only: answer keys (private repo), dev tooling, editor/container config
+reference/
+.dev/
+.vscode/
+.devcontainer/
+
+# homework data is distributed via versioned GitHub releases, not git
+hw1/articles/
+hw2/data/
+hw3/TCGA_Reports.csv
